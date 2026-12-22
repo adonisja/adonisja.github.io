@@ -2,12 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
+    <title>Akkeem Tyrell · Backend &amp; AI Engineer</title>
+    <meta name="description" content="Akkeem Tyrell, backend and AI engineer in New York. Builder of AsheFlow, a dispatch platform used daily by 6–7 drivers. B.S. Computer Science, CUNY, Dec 2026." />
+    <meta name="theme-color" content="#faf8f4" />
+    <script>
+      // Runs before first paint so the page never flashes the wrong theme.
+      ;(function () {
+        var t
+        try { t = localStorage.getItem('theme') } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = t
+        if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#14161a'
+      })()
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://adonisja.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://adonisja.github.io/" />
+    <meta property="og:title" content="Akkeem Tyrell · Backend &amp; AI Engineer" />
+    <meta property="og:description" content="Builder of AsheFlow, a dispatch platform used daily by 6–7 drivers. Projects in FastAPI, PostgreSQL, React and LLM APIs." />
+    <meta property="og:image" content="https://adonisja.github.io/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>This site needs JavaScript. Contact: tyrellakkeem@gmail.com · <a href="/Akkeem_Tyrell_Resume.pdf">Résumé (PDF)</a></noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,0 +1,134 @@
+{
+  "name": "Akkeem Tyrell",
+  "contact": [
+    "Bronx, NY",
+    "tyrellakkeem@gmail.com",
+    "linkedin.com/in/akkeem-tyrell",
+    "github.com/adonisja",
+    "asheflow.com"
+  ],
+  "links": {
+    "tyrellakkeem@gmail.com": "mailto:tyrellakkeem@gmail.com",
+    "linkedin.com/in/akkeem-tyrell": "https://www.linkedin.com/in/akkeem-tyrell/",
+    "github.com/adonisja": "https://github.com/adonisja",
+    "asheflow.com": "https://asheflow.com"
+  },
+  "sections": [
+    {
+      "title": "Education",
+      "items": [
+        {
+          "head": "Medgar Evers College, City University of New York (CUNY)",
+          "right": "Dec 2026",
+          "sub": "Bachelor of Science in Computer Science",
+          "subright": "Brooklyn, NY",
+          "bullets": [
+            "Coursework: Data Structures, Algorithms, Databases, Computer Architecture, Systems Design",
+            "Certificates: CUNY Tech Prep (Data Science, 2026), CodePath Cybersecurity (2025)"
+          ],
+          "plain": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "items": [
+        {
+          "head": "AsheFlow",
+          "link": "https://asheflow.com",
+          "stack": "FastAPI, PostgreSQL, React, React Native, AWS",
+          "right": "Feb 2026 – Present",
+          "bullets": [
+            "Built a dispatch platform used daily by 6–7 drivers, saving 60–75 min of dispatch and 1–2 hrs of sorting per day",
+            "Designed a multi-tenant FastAPI + PostgreSQL backend (190+ tables, ~790 endpoints), React web dashboards and a React Native driver app with offline mode and push notifications",
+            "Automated CI/CD in GitHub Actions: 10,000+ tests and Semgrep and OSV-Scanner security scans gate every deploy to AWS EC2, with secrets in SSM and no SSH access",
+            "Implemented GDPR data erasure, redacted audit logs and MFA; documented 1,000+ architecture decisions"
+          ]
+        },
+        {
+          "head": "Angel Filter",
+          "link": "https://github.com/adonisja/NLIP-Project",
+          "stack": "Python, FastAPI, LLM APIs, Embeddings",
+          "right": "Apr 2026 – Oct 2026",
+          "bullets": [
+            "Led development of a CUNY capstone search agent that queries 6 LLM and search providers (OpenAI, Gemini, WatsonX and others) concurrently, isolating provider failures",
+            "Engineered embedding-based ranking that rewards cross-provider agreement and penalizes ads; 255 tests"
+          ]
+        },
+        {
+          "head": "Project DJA",
+          "link": "https://github.com/Sawyer0/ai-innovation-challenge_software-track",
+          "stack": "Python, Claude API, React, TypeScript",
+          "right": "Apr 2026",
+          "bullets": [
+            "Developed an AI academic advisor in 48 hours at the BMCC AI Innovation Challenge; rule checks block F-1, TAP and Pell violations before Claude plans courses",
+            "Integrated tool use over a 3,467-course catalog with structured JSON output and a Gemini fallback; 63 tests"
+          ]
+        },
+        {
+          "head": "Lumina",
+          "link": "https://github.com/adonisja/LesionRec",
+          "stack": "React, FastAPI, Gemini, AWS S3",
+          "right": "Oct 2025 – Jan 2026",
+          "bullets": [
+            "Created a privacy-first skin-analysis app with Gemini; images are background-removed with WebAssembly and EXIF-scrubbed in the browser before upload to S3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Experience",
+      "items": [
+        {
+          "head": "Carib News, Inc.",
+          "right": "Sep 2024 – Mar 2025",
+          "sub": "Social Media Analyst Intern",
+          "subright": "",
+          "bullets": [
+            "Analyzed 5,000+ reader survey responses with Python sentiment analysis and presented ad-placement recommendations to marketing that raised ad revenue 13%",
+            "Launched personalized HubSpot newsletters that grew subscribers 7%"
+          ]
+        },
+        {
+          "head": "NYCD",
+          "right": "Oct 2023 – Present",
+          "sub": "Delivery Associate Trainer",
+          "subright": "",
+          "bullets": [
+            "Trained and coordinated 5–10 associates on 100+ stop routes using route-optimization software"
+          ]
+        },
+        {
+          "head": "ACM, Medgar Evers Chapter",
+          "right": "Jan 2024 – Oct 2025",
+          "sub": "Vice President",
+          "subright": "Brooklyn, NY",
+          "bullets": [
+            "Organized chapter events and coordinated student hackathon teams across the CS department"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Technical Skills",
+      "skills": [
+        [
+          "Languages",
+          "Python, TypeScript, JavaScript, SQL, C++, Bash, Swift"
+        ],
+        [
+          "Frameworks",
+          "FastAPI, SQLAlchemy, Celery, React, React Native, Node.js, Tailwind CSS"
+        ],
+        [
+          "Cloud & Data",
+          "AWS (EC2, S3, Lambda, Cognito, CDK), PostgreSQL, DynamoDB, MongoDB, Docker, GitHub Actions"
+        ],
+        [
+          "AI & Security",
+          "Claude API, Gemini, OpenAI, agentic tool use, embeddings, Semgrep, OWASP Top 10"
+        ]
+      ]
+    }
+  ]
+}
