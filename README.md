@@ -10,7 +10,7 @@ It uses two HTML entry points instead of a router because GitHub Pages can't ser
 | Command | What it does |
 |---|---|
 | `npm run dev` | Local dev server |
-| `npm run sync` | Copies resume facts and the PDF from `../Job_Tool/resume` (stops if it finds a phone number) |
+| `npm run sync` | Writes the public version of the resume facts and PDF from `../Job_Tool/resume` (stops if it finds private details) |
 | `python3 scripts/make-og.py` | Redraws the link-preview images |
 | `npm run build` | Type-checks and builds to `dist/` |
 | `npm run deploy` | Builds and publishes to GitHub Pages |

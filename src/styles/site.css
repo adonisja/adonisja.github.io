@@ -791,9 +791,6 @@ a:hover {
   .metrics--wide {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .metrics--3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 }
 .note {
   font-size: 0.9rem;

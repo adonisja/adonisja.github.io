@@ -1,7 +1,7 @@
 // Public, product-level case study for AsheFlow. Facts come from resume.json.
 import { SiteFooter, SiteHeader } from '../components/Chrome'
 import { ArrowIcon, ExternalIcon } from '../components/Icons'
-import { asheflow, asheflowMetrics, asheflowScale } from '../data/site'
+import { asheflow, asheflowMetrics } from '../data/site'
 
 const highlights = [
   {
@@ -44,14 +44,11 @@ export default function AsheFlow() {
           </h1>
           <p className="cs-hero__lead">
             A multi-tenant dispatch platform. Dispatchers plan the day in web dashboards; drivers get
-            their assignments in a mobile app. It’s used every day at one delivery station.
+            their assignments in a mobile app.
           </p>
           <ul className="cs-facts">
             <li>
               <b>Timeline</b> {asheflow.right}
-            </li>
-            <li>
-              <b>Status</b> In daily use
             </li>
             <li>
               <b>Stack</b> {asheflow.stack}
@@ -62,9 +59,9 @@ export default function AsheFlow() {
           </a>
         </section>
 
-        <section className="cs-section wrap" aria-labelledby="results">
+        <section className="cs-section wrap" aria-labelledby="glance">
           <div className="cs-grid">
-            <h2 id="results">Results</h2>
+            <h2 id="glance">At a glance</h2>
             <dl className="metrics metrics--wide">
               {asheflowMetrics.map((m) => (
                 <div key={m.label} className="metric">
@@ -92,7 +89,7 @@ export default function AsheFlow() {
                   sizes="(min-width: 1100px) 760px, 100vw"
                   width={1680}
                   height={990}
-                  alt="AsheFlow's Assignments board. A header shows 8 trucks dispatched and all trucks published. Below, an Unassigned column lists drivers and captains, and three truck columns (Atlas, Eagle, Empire) each list a crew of leads, trainers and walkers with confirm, call, swap and remove controls."
+                  alt="AsheFlow's Assignments board. A header tracks the publishing steps. Below, an Unassigned column sits beside three crew columns, each listing demo people with confirm, call, swap and remove controls."
                   decoding="async"
                 />
                 <figcaption>
@@ -171,18 +168,10 @@ export default function AsheFlow() {
           </div>
         </section>
 
-        <section className="cs-section wrap" aria-labelledby="scale">
+        <section className="cs-section wrap" aria-labelledby="code">
           <div className="cs-grid">
-            <h2 id="scale">Scale</h2>
+            <h2 id="code">The code</h2>
             <div className="prose">
-              <dl className="metrics metrics--wide metrics--3">
-                {asheflowScale.map((m) => (
-                  <div key={m.label} className="metric">
-                    <dt className="metric__value">{m.value}</dt>
-                    <dd className="metric__label">{m.label}</dd>
-                  </div>
-                ))}
-              </dl>
               <p className="note">
                 The repository is private. I’m glad to walk through the architecture in an interview.
               </p>

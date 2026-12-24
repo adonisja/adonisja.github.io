@@ -113,9 +113,8 @@ export default function Home() {
             {person.name}
           </h1>
           <p className="hero__lead">
-            I build backend systems and AI tools. My dispatch platform,{' '}
-            <a href="/asheflow/">AsheFlow</a>, is used every day by 6–7 drivers at a delivery
-            station.
+            I build backend systems and AI tools. My main project is{' '}
+            <a href="/asheflow/">AsheFlow</a>, a multi-tenant dispatch platform for delivery crews.
           </p>
           <p className="hero__meta">
             {education.sub}, {education.head.replace(', City University of New York (CUNY)', ' (CUNY)')} ·{' '}

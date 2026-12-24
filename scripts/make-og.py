@@ -29,12 +29,12 @@ def card(kicker, title, lines, out):
 card(
     "BACKEND & AI ENGINEER",
     "Akkeem Tyrell",
-    ["Builder of AsheFlow, a dispatch platform", "used daily by 6–7 drivers."],
+    ["Builder of AsheFlow, a multi-tenant", "dispatch platform for delivery crews."],
     ROOT / "public/og.png",
 )
 card(
     "CASE STUDY",
     "AsheFlow",
-    ["Multi-tenant dispatch platform. Saves", "60–75 min of dispatch every day."],
+    ["Multi-tenant dispatch platform with", "10,000+ tests gating every deploy."],
     ROOT / "public/asheflow/og.png",
 )

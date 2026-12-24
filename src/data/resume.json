@@ -40,7 +40,7 @@
           "stack": "FastAPI, PostgreSQL, React, React Native, AWS",
           "right": "Feb 2026 – Present",
           "bullets": [
-            "Built a dispatch platform used daily by 6–7 drivers, saving 60–75 min of dispatch and 1–2 hrs of sorting per day",
+            "Built a dispatch platform for delivery crews: web dashboards for dispatchers and a mobile app for drivers",
             "Designed a multi-tenant FastAPI + PostgreSQL backend (190+ tables, ~790 endpoints), React web dashboards and a React Native driver app with offline mode and push notifications",
             "Automated CI/CD in GitHub Actions: 10,000+ tests and Semgrep and OSV-Scanner security scans gate every deploy to AWS EC2, with secrets in SSM and no SSH access",
             "Implemented GDPR data erasure, redacted audit logs and MFA; documented 1,000+ architecture decisions"
@@ -91,19 +91,23 @@
           ]
         },
         {
-          "head": "NYCD",
+          "head": "Delivery company",
           "right": "Oct 2023 – Present",
-          "sub": "Delivery Associate Trainer",
+          "sub": "Delivery Trainer",
           "subright": "",
           "bullets": [
-            "Trained and coordinated 5–10 associates on 100+ stop routes using route-optimization software"
+            "Train new drivers and help coordinate a small team"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Leadership",
+      "items": [
         {
           "head": "ACM, Medgar Evers Chapter",
+          "stack": "Vice President",
           "right": "Jan 2024 – Oct 2025",
-          "sub": "Vice President",
-          "subright": "Brooklyn, NY",
           "bullets": [
             "Organized chapter events and coordinated student hackathon teams across the CS department"
           ]

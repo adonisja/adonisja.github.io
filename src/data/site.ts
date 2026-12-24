@@ -1,4 +1,4 @@
-// One typed view over resume.json (synced from Job_Tool/resume/content.json).
+// One typed view over resume.json (the public facts written by `npm run sync`).
 // Every fact on the site comes from that file. The few extra strings here are
 // labels and layout choices, not new claims.
 import resume from './resume.json'
@@ -32,7 +32,12 @@ export const person = {
 }
 
 export const education = section('Education').items![0]
-export const experience = section('Experience').items!
+// The resume lists leadership separately, with the role in `stack`. The site
+// shows both in one list.
+export const experience: Item[] = [
+  ...section('Experience').items!,
+  ...section('Leadership').items!.map((i) => ({ ...i, sub: i.sub ?? i.stack })),
+]
 export const skills = section('Technical Skills').skills!
 
 export type Project = Item & {
@@ -63,14 +68,8 @@ export const asheflow = projects[0]
 
 // Headline numbers for AsheFlow, restated from the resume.json bullets.
 export const asheflowMetrics = [
-  { value: '6–7', label: 'drivers use it daily at one delivery station' },
-  { value: '60–75 min', label: 'of dispatch work saved per day' },
-  { value: '1–2 hrs', label: 'of sorting work saved per day' },
   { value: '10,000+', label: 'tests gate every deploy' },
-]
-
-export const asheflowScale = [
-  { value: '190+', label: 'PostgreSQL tables' },
   { value: '~790', label: 'API endpoints' },
+  { value: '190+', label: 'PostgreSQL tables' },
   { value: '1,000+', label: 'architecture decisions documented' },
 ]
