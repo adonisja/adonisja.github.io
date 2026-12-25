@@ -63,7 +63,7 @@
           "right": "Apr 2026",
           "bullets": [
             "Developed an AI academic advisor in 48 hours at the BMCC AI Innovation Challenge; rule checks block F-1, TAP and Pell violations before Claude plans courses",
-            "Integrated tool use over a 3,467-course catalog with structured JSON output and a Gemini fallback; 63 tests"
+            "Grounded Claude's answers in a 3,467-course catalog, with JSON output and a Gemini fallback; 63 tests"
           ]
         },
         {
