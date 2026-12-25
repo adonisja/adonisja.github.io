@@ -147,7 +147,7 @@ export default function Home() {
           </header>
           <ol className="timeline">
             {experience.map((e) => (
-              <li key={e.head} className="timeline__item">
+              <li key={`${e.head} ${e.sub}`} className="timeline__item">
                 <div className="timeline__when">{e.right}</div>
                 <div>
                   <h3 className="timeline__role">

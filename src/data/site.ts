@@ -32,12 +32,12 @@ export const person = {
 }
 
 export const education = section('Education').items![0]
-// The resume lists leadership separately, with the role in `stack`. The site
-// shows both in one list.
+// The resume lists leadership separately and may keep the role in `stack`.
+// The site shows both sections in one list.
 export const experience: Item[] = [
   ...section('Experience').items!,
-  ...section('Leadership').items!.map((i) => ({ ...i, sub: i.sub ?? i.stack })),
-]
+  ...section('Leadership').items!,
+].map((i) => ({ ...i, sub: i.sub ?? i.stack }))
 export const skills = section('Technical Skills').skills!
 
 export type Project = Item & {
@@ -70,6 +70,6 @@ export const asheflow = projects[0]
 export const asheflowMetrics = [
   { value: '10,000+', label: 'tests gate every deploy' },
   { value: '~790', label: 'API endpoints' },
-  { value: '190+', label: 'PostgreSQL tables' },
+  { value: '180+', label: 'PostgreSQL tables' },
   { value: '1,000+', label: 'architecture decisions documented' },
 ]

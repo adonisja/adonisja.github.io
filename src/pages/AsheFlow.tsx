@@ -6,7 +6,7 @@ import { asheflow, asheflowMetrics } from '../data/site'
 const highlights = [
   {
     title: 'Multi-tenant backend',
-    body: 'One FastAPI + PostgreSQL backend serves every tenant, with 190+ tables behind ~790 endpoints.',
+    body: 'One FastAPI + PostgreSQL backend serves every tenant, with 180+ tables behind ~790 endpoints.',
   },
   {
     title: 'Driver app that works offline',
@@ -131,7 +131,7 @@ export default function AsheFlow() {
                     </div>
                     <div className="arch__box arch__box--strong">
                       <h3>PostgreSQL</h3>
-                      <p>190+ tables</p>
+                      <p>180+ tables</p>
                     </div>
                   </div>
                   <div className="arch__box">

@@ -25,16 +25,36 @@ const items = (title) => data.sections.find((s) => s.title === title)?.items ?? 
 
 // ---- Public wording -------------------------------------------------------
 // Entries are matched by role, not by name, so nothing private is written here.
-const job = items('Experience').filter((i) => /delivery/i.test(i.sub ?? ''))
-const app = items('Projects').filter((i) => i.head === 'AsheFlow')
-if (job.length !== 1 || app.length !== 1) fail('could not find exactly one entry to reword.')
+// The resume may keep the role in `sub` or `stack`, and may list this job as one
+// entry or several. Whatever it has is replaced by the public entries below.
+const isDelivery = (i) => /delivery|captain/i.test(`${i.sub ?? ''} ${i.stack ?? ''}`)
+const publicJobs = [
+  {
+    head: 'Delivery company',
+    stack: 'Delivery Associate Captain',
+    right: 'Aug 2026 – Present',
+    bullets: [
+      'Created a team captain role and a new workflow to fix a recurring delivery problem, which greatly reduced returned packages',
+      'Became one of the first captains',
+    ],
+  },
+  {
+    head: 'Delivery company',
+    stack: 'Delivery Associate Trainer',
+    right: 'Oct 2023 – Aug 2026',
+    bullets: ['Trained 17+ new drivers, each with a week of training and follow-up guidance'],
+  },
+]
 
-const removed = [job[0].head, ...job[0].bullets, app[0].bullets[0]]
-Object.assign(job[0], {
-  head: 'Delivery company',
-  sub: 'Delivery Trainer',
-  bullets: ['Train new drivers and help coordinate a small team'],
-})
+const experience = items('Experience')
+const jobs = experience.filter(isDelivery)
+const app = items('Projects').filter((i) => i.head === 'AsheFlow')
+if (jobs.length === 0 || app.length !== 1) fail('could not find the entries to reword.')
+
+const removed = [...jobs.flatMap((i) => [i.head, ...i.bullets]), app[0].bullets[0]]
+const at = experience.indexOf(jobs[0])
+const others = experience.filter((i) => !isDelivery(i))
+experience.splice(0, experience.length, ...others.slice(0, at), ...publicJobs, ...others.slice(at))
 app[0].bullets[0] =
   'Built a dispatch platform for delivery crews: web dashboards for dispatchers and a mobile app for drivers'
 
@@ -42,7 +62,7 @@ app[0].bullets[0] =
 const out = JSON.stringify(data, null, 2) + '\n'
 if (/\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b/.test(out)) fail('found what looks like a phone number.')
 if (removed.some((t) => out.includes(t))) fail('reworded text still appears somewhere else.')
-if (/\d\s*(min|hrs?|hours?)\b|\d\+?\s*(drivers|associates|stops?)\b|\bstations?\b/i.test(JSON.stringify([job, app])))
+if (/\d\s*(min|hrs?|hours?)\b|\d\+?\s*(drivers|associates|stops?)\b|\bstations?\b/i.test(JSON.stringify([publicJobs, app])))
   fail('found a workplace figure. Reword it in this script.')
 
 // ---- Public PDF: same renderer as the resume, run on the public data ------
@@ -51,6 +71,7 @@ try {
   copyFileSync(resolve(resumeDir, 'render.py'), join(tmp, 'render.py'))
   writeFileSync(join(tmp, 'content.json'), out)
   execFileSync(python, [join(tmp, 'render.py')], { stdio: 'inherit' })
+  execFileSync(python, [resolve(root, 'scripts/fit-pdf.py'), tmp], { stdio: 'inherit' })
   copyFileSync(join(tmp, 'resume.pdf'), resolve(root, 'public/Akkeem_Tyrell_Resume.pdf'))
   writeFileSync(resolve(root, 'src/data/resume.json'), out)
 } finally {

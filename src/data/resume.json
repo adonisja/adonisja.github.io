@@ -41,7 +41,7 @@
           "right": "Feb 2026 – Present",
           "bullets": [
             "Built a dispatch platform for delivery crews: web dashboards for dispatchers and a mobile app for drivers",
-            "Designed a multi-tenant FastAPI + PostgreSQL backend (190+ tables, ~790 endpoints), React web dashboards and a React Native driver app with offline mode and push notifications",
+            "Designed a multi-tenant FastAPI + PostgreSQL backend (180+ tables, ~790 endpoints), React web dashboards and a React Native driver app with offline mode and push notifications",
             "Automated CI/CD in GitHub Actions: 10,000+ tests and Semgrep and OSV-Scanner security scans gate every deploy to AWS EC2, with secrets in SSM and no SSH access",
             "Implemented GDPR data erasure, redacted audit logs and MFA; documented 1,000+ architecture decisions"
           ]
@@ -82,21 +82,28 @@
       "items": [
         {
           "head": "Carib News, Inc.",
+          "stack": "Social Media Analyst Intern",
           "right": "Sep 2024 – Mar 2025",
-          "sub": "Social Media Analyst Intern",
-          "subright": "",
           "bullets": [
-            "Analyzed 5,000+ reader survey responses with Python sentiment analysis and presented ad-placement recommendations to marketing that raised ad revenue 13%",
+            "Recommended ad placements that raised ad revenue 13%, using Python sentiment analysis of 5,000+ surveys",
             "Launched personalized HubSpot newsletters that grew subscribers 7%"
           ]
         },
         {
           "head": "Delivery company",
-          "right": "Oct 2023 – Present",
-          "sub": "Delivery Trainer",
-          "subright": "",
+          "stack": "Delivery Associate Captain",
+          "right": "Aug 2026 – Present",
           "bullets": [
-            "Train new drivers and help coordinate a small team"
+            "Created a team captain role and a new workflow to fix a recurring delivery problem, which greatly reduced returned packages",
+            "Became one of the first captains"
+          ]
+        },
+        {
+          "head": "Delivery company",
+          "stack": "Delivery Associate Trainer",
+          "right": "Oct 2023 – Aug 2026",
+          "bullets": [
+            "Trained 17+ new drivers, each with a week of training and follow-up guidance"
           ]
         }
       ]
@@ -127,7 +134,7 @@
         ],
         [
           "Cloud & Data",
-          "AWS (EC2, S3, Lambda, Cognito, CDK), PostgreSQL, DynamoDB, MongoDB, Docker, GitHub Actions"
+          "AWS (EC2, S3, Lambda, Cognito, CDK), PostgreSQL, DynamoDB, MongoDB, Docker"
         ],
         [
           "AI & Security",
